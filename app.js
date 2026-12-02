@@ -374,7 +374,7 @@
     {
       kind: "letter",
       paragraphs: [
-        "Efort...",
+        "Effort...",
       ]
     },
     {
@@ -404,7 +404,7 @@
     {
       kind: "letter",
       paragraphs: [
-        "I think that would a rather lovely evening.",
+        "I think that would be a rather lovely evening.",
       ]
     },
     {
